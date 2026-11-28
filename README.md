@@ -69,3 +69,32 @@ Estado: En desarrollo
 
 API base implementada y validada.
 Modulos empresariales pendientes de implementacion.
+
+## Base de datos MySQL
+
+- Motor: MySQL 8.4
+- Base de datos: datamind_db
+- Total de tablas: 12
+- Contenedor: datamind-mysql
+- Conexion: SQLAlchemy y PyMySQL
+
+## Configuracion de la base de datos
+
+Crear el archivo .env utilizando .env.example como
+referencia y establecer contrasenas seguras.
+
+    docker compose up -d
+
+Ejecutar el script database/schema.sql en MySQL.
+
+## Endpoint de conexion
+
+GET /api/v1/database/status
+
+Permite verificar la conexion entre FastAPI y MySQL.
+
+## Seguridad
+
+Las credenciales se almacenan en variables de entorno.
+El archivo .env no debe publicarse en GitHub.
+El endpoint de diagnostico es para uso en desarrollo.

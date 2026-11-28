@@ -52,3 +52,21 @@ def listar_modulos():
         "total": len(modulos),
         "modulos": modulos
     }
+
+
+from fastapi import HTTPException
+from sqlalchemy.exc import SQLAlchemyError
+from app.database import verificar_conexion
+
+
+@app.get("/api/v1/database/status", tags=["Base de datos"])
+def estado_base_datos():
+
+    try:
+        return verificar_conexion()
+
+    except SQLAlchemyError:
+        raise HTTPException(
+            status_code=503,
+            detail="Base de datos no disponible"
+        )
