@@ -85,3 +85,8 @@ app.include_router(categorias.router)
 from app.routers import productos
 
 app.include_router(productos.router)
+
+
+from app.routers import inventarios
+
+app.include_router(inventarios.router)
