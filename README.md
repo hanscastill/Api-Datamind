@@ -98,3 +98,28 @@ Permite verificar la conexion entre FastAPI y MySQL.
 Las credenciales se almacenan en variables de entorno.
 El archivo .env no debe publicarse en GitHub.
 El endpoint de diagnostico es para uso en desarrollo.
+
+## Modulo de clientes
+
+Modulo CRUD empresarial con persistencia en MySQL.
+
+| Metodo | Endpoint | Funcion |
+|---|---|---|
+| GET | /api/v1/clientes | Listar clientes activos |
+| GET | /api/v1/clientes/{id_cliente} | Consultar cliente |
+| POST | /api/v1/clientes | Registrar cliente |
+| PUT | /api/v1/clientes/{id_cliente} | Actualizar cliente |
+| DELETE | /api/v1/clientes/{id_cliente} | Desactivar cliente |
+
+### Caracteristicas
+
+- Persistencia de datos en MySQL.
+- Modelos ORM con SQLAlchemy.
+- Validacion de datos con Pydantic.
+- Validacion de correos electronicos.
+- Control de documentos duplicados.
+- Eliminacion logica de registros.
+- Paginacion de resultados.
+- Documentacion automatica con Swagger.
+- Manejo de errores HTTP.
+

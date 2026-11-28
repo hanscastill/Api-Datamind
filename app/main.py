@@ -70,3 +70,8 @@ def estado_base_datos():
             status_code=503,
             detail="Base de datos no disponible"
         )
+
+
+from app.routers import clientes
+
+app.include_router(clientes.router)
