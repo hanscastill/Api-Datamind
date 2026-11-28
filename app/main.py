@@ -90,3 +90,11 @@ app.include_router(productos.router)
 from app.routers import inventarios
 
 app.include_router(inventarios.router)
+
+
+from app.models.rol import Rol
+from app.models.usuario import Usuario
+
+from app.routers import ventas
+
+app.include_router(ventas.router)
