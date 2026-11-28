@@ -75,3 +75,13 @@ def estado_base_datos():
 from app.routers import clientes
 
 app.include_router(clientes.router)
+
+
+from app.routers import categorias
+
+app.include_router(categorias.router)
+
+
+from app.routers import productos
+
+app.include_router(productos.router)

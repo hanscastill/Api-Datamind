@@ -123,3 +123,29 @@ Modulo CRUD empresarial con persistencia en MySQL.
 - Documentacion automatica con Swagger.
 - Manejo de errores HTTP.
 
+
+## Modulo de categorias
+
+- Registro de categorias.
+- Consulta individual y listado.
+- Actualizacion de categorias.
+- Eliminacion de categorias.
+
+## Modulo de productos
+
+- Registro de productos empresariales.
+- Consulta individual y listado.
+- Actualizacion de productos.
+- Eliminacion logica.
+- Busqueda por nombre y codigo.
+- Filtrado por categoria.
+- Control de codigos duplicados.
+- Gestion de precios y costos.
+- Integracion con MySQL y Swagger.
+
+## Estado actual
+
+- 19 endpoints REST disponibles.
+- 12 tablas en MySQL.
+- Modulos CRUD de clientes, categorias y productos.
+
